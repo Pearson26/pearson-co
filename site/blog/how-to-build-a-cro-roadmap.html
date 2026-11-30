@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to build a CRO roadmap that compounds | The Pearson Co.</title>
+  <meta name="description" content="A CRO roadmap sequences testing into waves over a quarter, not a single ranked backlog. Step by step, a worked example, and the mistakes that stall it.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#B784A7">
+  <link rel="canonical" href="https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to build a CRO roadmap that compounds | The Pearson Co.">
+  <meta property="og:description" content="A CRO roadmap sequences testing into waves over a quarter, not a single ranked backlog. Step by step, a worked example, and the mistakes that stall it.">
+  <meta property="og:url" content="https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html#article",
+      "headline": "How to build a CRO roadmap that survives the first bad quarter",
+      "description": "A CRO roadmap sequences testing into waves over a quarter, not a single ranked backlog. Step by step, a worked example, and the mistakes that stall it.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Person",
+        "name": "Lauren Pearson",
+        "url": "https://thepearsonco.com/",
+        "sameAs": ["https://www.linkedin.com/in/lpearsonn", "https://www.instagram.com/thepearsonco.dxb"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Pearson Co.",
+        "url": "https://thepearsonco.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thepearsonco.com/logo-the-pearson-co.png"
+        }
+      },
+      "url": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html",
+      "mainEntityOfPage": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepearsonco.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Knowledge Hub", "item": "https://thepearsonco.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "How to build a CRO roadmap", "item": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is the difference between a CRO roadmap and a prioritised test backlog?", "acceptedAnswer": { "@type": "Answer", "text": "A backlog ranks individual test ideas against each other. A roadmap sequences waves of work, an audit, a quick-wins wave, a structural wave, across a quarter or more, and uses a scoring method like ICE or PXL inside each wave to decide the order within it. The roadmap is the calendar; the backlog score is how you fill it." } },
+        { "@type": "Question", "name": "How long should a first CRO roadmap cover?", "acceptedAnswer": { "@type": "Answer", "text": "One quarter is usually the right horizon for a first roadmap, long enough to run an audit and several tests, short enough to review and adjust before assumptions go stale. A roadmap stretched across a full year without a reset point tends to keep running tests against a funnel that has already changed underneath it." } },
+        { "@type": "Question", "name": "Does a CRO roadmap need a dedicated testing tool before it can start?", "acceptedAnswer": { "@type": "Answer", "text": "No. The audit and the quick-wins wave can run on existing analytics and a spreadsheet. A dedicated experimentation platform earns its cost once the structural wave needs to run split tests with enough statistical rigour that a spreadsheet can no longer track it safely." } },
+        { "@type": "Question", "name": "Who should own a CRO roadmap on a founder-led team?", "acceptedAnswer": { "@type": "Answer", "text": "One named owner, whether that is the founder, a growth hire or a fractional consultant, who holds the calendar and the review cadence. A roadmap with no single owner tends to collapse into whichever test someone feels like running that week, which is the exact drift a roadmap exists to prevent." } },
+        { "@type": "Question", "name": "What happens if a test on the roadmap fails or shows no result?", "acceptedAnswer": { "@type": "Answer", "text": "It stays on the roadmap as a completed, documented result, not a wasted slot. A test that moves nothing still answers a real question about the page or the audience, and skipping the write-up to move straight to the next idea is how teams end up re-running the same failed test eighteen months later." } }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://thepearsonco.com/blog/how-to-build-a-cro-roadmap.html#howto",
+      "name": "How to build a CRO roadmap",
+      "step": [
+        { "@type": "HowToStep", "name": "Audit before scheduling a single test", "text": "Pull analytics, session recordings and on-site survey responses first, so the roadmap is built on where visitors actually drop off rather than where the team assumes they drop off." },
+        { "@type": "HowToStep", "name": "Group findings into waves, not one long list", "text": "Sort audit findings into a quick-wins wave, copy, layout and friction fixes that need no new tooling, and a structural wave, bigger changes to flow or pricing presentation that need a proper split test." },
+        { "@type": "HowToStep", "name": "Score and sequence within each wave", "text": "Apply a consistent scoring method, such as ICE or PXL, to rank ideas inside each wave, then schedule the highest-scoring quick wins first to build momentum while the structural wave is still being designed." },
+        { "@type": "HowToStep", "name": "Set a testing cadence and a review date", "text": "Commit to how many tests run per month given the site's actual traffic, and fix a specific date to review the whole roadmap against results so far, not an open-ended intention to check in eventually." },
+        { "@type": "HowToStep", "name": "Report results back on a fixed rhythm", "text": "Share what shipped, what moved the metric, and what the roadmap's next wave looks like, on the same cadence every time, so stakeholders see a programme rather than a series of disconnected experiments." }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="/" aria-label="The Pearson Co. home">
+        <img src="/logo-the-pearson-co.png" alt="The Pearson Co.">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="has-dropdown">
+          <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true">&#9662;</span></button>
+          <div class="dropdown" id="services-menu">
+            <a href="/services/fractional-sales.html">Fractional sales</a>
+            <a href="/services/gcc-market-entry-diagnostic.html">GCC market entry diagnostic</a>
+            <a href="/services/hospitality-tech-market-entry.html">Hospitality tech &amp; market entry</a>
+            <a href="/services/revenue-operations.html">Revenue operations</a>
+            <a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a>
+            <a class="dropdown-all" href="/services/">View all services &#8594;</a>
+          </div>
+        </div>
+        <a href="/blog/">Knowledge Hub</a>
+        <a href="/#about">About</a>
+        <a href="/#contact" class="nav-cta">Book a GCC chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <article class="article-wrap">
+      <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rarr; <a href="/blog/">Knowledge Hub</a> &rarr; <span>How to build a CRO roadmap</span></nav>
+      <p class="article-eyebrow">Conversion &amp; funnel optimisation</p>
+      <h1>How to build a CRO roadmap. <em>Waves of work, not one long list.</em></h1>
+      <p class="article-byline"><a href="/#about"><b>Lauren Pearson</b></a><span class="dot"></span>Founder, The Pearson Co.<span class="dot"></span>30 November 2026<span class="dot"></span>8 min read</p>
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson</a>, Founder of The Pearson Co., a growth and conversion consultant for founder-led and SaaS teams. More on her background at <a href="/#about">the about section</a>.</p>
+
+      <div class="answer-box">A CRO roadmap sequences work into waves across a quarter: an audit first, then quick wins, then structural tests, each wave scored and ordered on its own. It is a calendar with a cadence and a review date, not a single ranked list of ideas with no sense of time.</div>
+
+      <div class="prose">
+        <h2>The short answer. <em>A calendar, not just a ranking.</em></h2>
+        <p>I'm Lauren Pearson, and most teams that ask me for help with CRO already have a list of test ideas somewhere, a shared document, a Slack thread, a slide from a workshop six months ago. What they rarely have is a roadmap: a sequence of waves across a quarter, each with its own purpose, its own scoring pass and a fixed point where someone actually reviews what happened. A ranked list tells you what to try next. A roadmap tells you what this quarter is for, and what comes after it.</p>
+        <p>An NP Digital survey of 300 companies, self-reporting their own CRO programme maturity, found that 54% sit at "occasional testing", running tests without a consistent programme behind them, while only around a tenth have reached a stage built on continuous experimentation. That is one survey rather than an industry census, worth treating as directional, but it matches a pattern that shows up constantly in practice: most teams are not short of test ideas. They are short of the structure that turns scattered testing into a programme that compounds.</p>
+
+        <h2>Step by step. <em>Five moves from a messy list to a working roadmap.</em></h2>
+        <p>Start with an audit, not a brainstorm. Pull analytics drop-off points, session recordings and any on-site survey responses before adding a single new idea to the list, so the roadmap reflects where visitors are actually struggling rather than where the team assumes they are. A roadmap built from assumptions alone tends to spend its first wave testing problems that do not exist while the real drop-off point goes untouched.</p>
+        <p>Second, split everything the audit surfaces into two waves rather than one long list. A quick-wins wave covers copy, layout and friction fixes that need no new tooling and can usually ship within a sprint or two. A structural wave covers bigger changes, a pricing page redesign, a checkout flow rebuild, that need a proper split test and more lead time to build. Keeping these separate stops a single ambitious structural idea from blocking three smaller wins that could have shipped weeks earlier.</p>
+        <table>
+          <thead><tr><th>Wave</th><th>What belongs in it</th><th>Typical lead time</th></tr></thead>
+          <tbody>
+            <tr><td>Audit</td><td>Analytics review, session recordings, on-site survey findings</td><td>1 to 2 weeks</td></tr>
+            <tr><td>Quick wins</td><td>Copy, layout, trust signals, form friction</td><td>1 to 2 sprints</td></tr>
+            <tr><td>Structural</td><td>Flow changes, pricing presentation, major page rebuilds</td><td>4 to 8 weeks</td></tr>
+          </tbody>
+        </table>
+        <p>Third, score and sequence within each wave using a consistent method, ICE, PXL or whichever framework the team has already agreed on. This is where a dedicated scoring exercise does the real work; our <a href="/blog/how-to-prioritise-cro-experiments.html">guide to prioritising CRO experiments</a> covers exactly how to run that scoring pass, and a roadmap leans on that method rather than replacing it, applying it separately inside the quick-wins wave and again inside the structural wave so a fast, low-effort idea never gets stuck behind a slower, more ambitious one purely because it was logged later.</p>
+        <p>Fourth, set an actual testing cadence based on the site's traffic, not an aspirational one. A site with enough volume to reach significance on a test every two weeks can realistically run a denser quick-wins wave than one that needs six weeks per test to get a reliable read. Committing to a cadence the traffic cannot support is the single fastest way to make a roadmap feel like it is failing, when the real problem is a calendar built on borrowed numbers from a bigger site. Convert's 2026 data on live CRO programmes found 70% of teams run experiments to at least 95% statistical confidence, with nearly half pushing to 99% or higher, which is worth knowing before setting a cadence, since the stricter the confidence bar a team holds itself to, the longer each test genuinely needs to run before the result can be trusted.</p>
+        <p>Rough capacity planning helps here more than most teams expect. A page converting at a few percent with a few hundred visits a day will take considerably longer to reach a reliable result than a high-traffic checkout flow, and sketching that out before committing to "one test every two weeks" avoids a roadmap that looks achievable on a slide and immediately falls behind once the first test runs for a month with still no clear read.</p>
+        <p>Fifth, fix a review date before the quarter starts, not after it ends. The review should ask three things: which tests shipped against plan, what the data said about each one, win, loss or inconclusive, and what that means for the next wave's sequencing. A roadmap without a scheduled review tends to just keep adding ideas to the list without anyone stepping back to ask whether the current approach is actually working.</p>
+
+        <h2>A worked example. <em>An illustrative UK subscription business's first quarter.</em></h2>
+        <p>An illustrative UK subscription business, not a named client, started with eleven scattered test ideas from three different people and no shared sense of what order to run them in. Running the audit first surfaced a form-abandonment spike at a single step nobody on the team had flagged, a required field asking for a company name on a product aimed mostly at individual buyers. That single finding went straight into the quick-wins wave, scored highest under the team's ICE method because it needed almost no build effort and addressed a clear, measured drop-off point.</p>
+        <p>The structural wave, a pricing page redesign three people had been separately advocating for, got scheduled for weeks five through nine instead of starting immediately, once the team recognised it needed proper design and development time that the quick-wins wave did not. By the review date at the end of the quarter, the form fix had shipped and measurably reduced abandonment at that step, and the pricing redesign was mid-test with an early but not yet conclusive read. No invented lift percentage here; the result that mattered was that the team walked into the review with a clear account of what had shipped, what had worked, and what was still running, rather than a vague sense that "we did some testing this quarter".</p>
+        <p>The review itself followed the same short agenda every time, what shipped against the plan, what the data said about each item, and what that meant for the next wave's order, rather than turning into an open-ended debate about new ideas. Two more quick wins the audit had originally ranked lower moved up the next wave once the form fix's result came in, since a confirmed win on form friction made a second, related field-reduction test look more promising than it had scored in isolation. That kind of adjustment is exactly what a review date is for: not a verdict on whether the roadmap worked, but a chance to re-sequence it with slightly better information than the team had at the start of the quarter.</p>
+
+        <h2>Common mistakes. <em>Where CRO roadmaps stall before they compound.</em></h2>
+        <p>The first is treating the roadmap as a single ranked list rather than a sequence of waves. Without the quick-wins versus structural split, a handful of ambitious ideas tend to dominate the schedule, and small, fast wins that could have shipped in week one wait behind them for no good reason.</p>
+        <p>The second is skipping the audit and filling the roadmap from a brainstorm instead. A roadmap built on assumptions rather than actual drop-off data spends its early weeks testing guesses, and a quarter can pass before the real problem even makes it onto the list.</p>
+        <p>The third is setting a testing cadence the site's traffic cannot support, borrowed from a case study or a louder competitor rather than calculated from the team's own numbers. A roadmap that promises more tests than the traffic can validate just produces a string of inconclusive results that look like failure rather than a calendar problem.</p>
+        <p>The fourth is never scheduling the review, so the roadmap quietly becomes an ever-growing list with no point where anyone asks whether the sequencing still makes sense. By the time someone does ask, usually when a new hire requests to see "the CRO programme", there often isn't one to show, just a backlog with some things crossed off.</p>
+        <p>The fifth is dropping a test's write-up the moment it fails to move the metric. An inconclusive or negative result is still an answer, and skipping the documentation is how teams end up proposing, and sometimes running, the same test again eighteen months later with no memory of having tried it before.</p>
+        <p>The sixth is running the roadmap entirely inside one person's head, a mental ranking adjusted on the fly rather than written down anywhere. That works fine until that person is on leave, changes role, or simply forgets which test came from which audit finding, at which point the roadmap effectively disappears even though the test ideas it was built from are still sitting in a document somewhere.</p>
+        <p>Our <a href="/services/conversion-rate-optimisation-strategy.html">conversion rate optimisation strategy work</a> builds exactly this structure, the waves, the cadence and the review date, before a single test goes live, because a roadmap assembled after testing has already started tends to just formalise whatever was happening by accident.</p>
+      </div>
+
+      <section class="faq" aria-label="Frequently asked questions">
+        <h2>Common <em>questions.</em></h2>
+        <details><summary>What is the difference between a CRO roadmap and a prioritised test backlog?</summary><p>A backlog ranks individual test ideas against each other. A roadmap sequences waves of work, an audit, a quick-wins wave, a structural wave, across a quarter or more, and uses a scoring method like ICE or PXL inside each wave to decide the order within it. The roadmap is the calendar; the backlog score is how you fill it.</p></details>
+        <details><summary>How long should a first CRO roadmap cover?</summary><p>One quarter is usually the right horizon for a first roadmap, long enough to run an audit and several tests, short enough to review and adjust before assumptions go stale. A roadmap stretched across a full year without a reset point tends to keep running tests against a funnel that has already changed underneath it.</p></details>
+        <details><summary>Does a CRO roadmap need a dedicated testing tool before it can start?</summary><p>No. The audit and the quick-wins wave can run on existing analytics and a spreadsheet. A dedicated experimentation platform earns its cost once the structural wave needs to run split tests with enough statistical rigour that a spreadsheet can no longer track it safely.</p></details>
+        <details><summary>Who should own a CRO roadmap on a founder-led team?</summary><p>One named owner, whether that is the founder, a growth hire or a fractional consultant, who holds the calendar and the review cadence. A roadmap with no single owner tends to collapse into whichever test someone feels like running that week, which is the exact drift a roadmap exists to prevent.</p></details>
+        <details><summary>What happens if a test on the roadmap fails or shows no result?</summary><p>It stays on the roadmap as a completed, documented result, not a wasted slot. A test that moves nothing still answers a real question about the page or the audience, and skipping the write-up to move straight to the next idea is how teams end up re-running the same failed test eighteen months later.</p></details>
+      </section>
+
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson, Founder of The Pearson Co.</a>, a Dubai-based fractional SaaS sales and GCC market entry consultant.</p>
+
+      <div class="article-cta">
+        <h2>Got a list of test ideas but no actual roadmap? <em>Let's build one.</em></h2>
+        <p>Send me where your CRO testing stands today and I'll help you turn the list into a sequenced, reviewable programme.</p>
+        <a class="button" data-track="article_cta_click" href="/#contact">Let's talk <span>&#8593;</span></a>
+      </div>
+
+      <div class="related">
+        <p class="related-label">Related reading</p>
+        <ul>
+          <li><a href="/services/conversion-rate-optimisation.html">Conversion rate optimisation services</a></li>
+          <li><a href="/services/conversion-rate-optimisation-strategy.html">Conversion rate optimisation strategy</a></li>
+          <li><a href="/blog/how-to-prioritise-cro-experiments.html">How to prioritise CRO experiments</a></li>
+          <li><a href="/blog/cro-goals-and-kpis.html">CRO goals and KPIs</a></li>
+          <li><a href="/blog/what-is-a-good-conversion-rate.html">What is a good conversion rate?</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer><div class="container footer-main"><img src="/logo-the-pearson-co-light.png" alt="The Pearson Co."><p>Real meetings, real pipeline, real customers.</p><div><a href="/services/">Services</a><a href="/blog/">Knowledge Hub</a><a href="/#about">About</a><a href="/#contact">Contact</a></div></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> The Pearson Co.</span><span>Dubai, UAE &middot; Global reach</span><a href="/privacy.html">Privacy</a></div></footer>
+  <a class="whatsapp-float" data-track="whatsapp_click" href="https://wa.me/971585265835?text=Hi%20Lauren%2C%20I%27d%20like%20to%20speak%20about%20working%20with%20The%20Pearson%20Co." target="_blank" rel="noopener" aria-label="Message Lauren on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3.1 1 4.2.8.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.2-.3-.4-.4-.7-.5Z"/></svg></a>
+  <aside class="cookie-banner" id="cookie-banner" aria-label="Cookie choices" hidden>
+    <p><strong>Your privacy matters.</strong> With your permission, this site uses analytics and advertising tools to understand what is useful and improve marketing.</p>
+    <div><button class="cookie-secondary" id="cookie-reject" type="button">Essential only</button><button class="button" id="cookie-accept" type="button">Accept analytics</button></div>
+  </aside>
+  <script src="/tracking-config.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

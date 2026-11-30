@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A sales rep dashboard that drives action | The Pearson Co.</title>
+  <meta name="description" content="A sales rep dashboard works when it shows today's actions, not team totals. How it works in practice, what good looks like, and the pitfalls to avoid.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#B784A7">
+  <link rel="canonical" href="https://thepearsonco.com/blog/sales-rep-dashboard.html">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="A sales rep dashboard that drives action | The Pearson Co.">
+  <meta property="og:description" content="A sales rep dashboard works when it shows today's actions, not team totals. How it works in practice, what good looks like, and the pitfalls to avoid.">
+  <meta property="og:url" content="https://thepearsonco.com/blog/sales-rep-dashboard.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://thepearsonco.com/blog/sales-rep-dashboard.html#article",
+      "headline": "A sales rep dashboard, built around today's actions",
+      "description": "A sales rep dashboard works when it shows today's actions, not team totals. How it works in practice, what good looks like, and the pitfalls to avoid.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "author": {
+        "@type": "Person",
+        "name": "Lauren Pearson",
+        "url": "https://thepearsonco.com/",
+        "sameAs": ["https://www.linkedin.com/in/lpearsonn", "https://www.instagram.com/thepearsonco.dxb"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Pearson Co.",
+        "url": "https://thepearsonco.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thepearsonco.com/logo-the-pearson-co.png"
+        }
+      },
+      "url": "https://thepearsonco.com/blog/sales-rep-dashboard.html",
+      "mainEntityOfPage": "https://thepearsonco.com/blog/sales-rep-dashboard.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thepearsonco.com/blog/sales-rep-dashboard.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepearsonco.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Knowledge Hub", "item": "https://thepearsonco.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "A sales rep dashboard", "item": "https://thepearsonco.com/blog/sales-rep-dashboard.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thepearsonco.com/blog/sales-rep-dashboard.html#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "What should a sales rep's own dashboard show that a manager's dashboard does not?", "acceptedAnswer": { "@type": "Answer", "text": "A rep's dashboard should answer one question: what do I need to act on today. That means deals needing a next step, anything gone quiet, and the rep's own gap to target. A manager's dashboard answers a different question, who on the team needs help this week, so it is built around five or six people, not one person's open pipeline." } },
+        { "@type": "Question", "name": "How many panels should a sales rep dashboard have?", "acceptedAnswer": { "@type": "Answer", "text": "Four is usually enough: the personal target gap, deals needing action today, stalled deals flagged by days since last meaningful touch, and the next best deal to prioritise. Adding more panels past that tends to bury the one number that should get looked at first." } },
+        { "@type": "Question", "name": "Should a rep dashboard show team or company-wide numbers?", "acceptedAnswer": { "@type": "Answer", "text": "No, or only as a single reference line at most. A rep dashboard loaded with team and company totals turns into a smaller version of the executive dashboard, which answers a board-level question rather than the one a rep actually has to act on between calls." } },
+        { "@type": "Question", "name": "How often should a sales rep dashboard refresh?", "acceptedAnswer": { "@type": "Answer", "text": "Live or near enough to it, ideally pulling straight from the CRM rather than a spreadsheet someone updates once a day. A rep deciding who to call next off a dashboard that is twelve hours stale is working from a pipeline that has already moved on." } },
+        { "@type": "Question", "name": "Who should build a sales rep's dashboard, the rep or revenue operations?", "acceptedAnswer": { "@type": "Answer", "text": "Revenue operations or a sales manager should build the structure and the underlying fields, since a rep rebuilding their own view in a spreadsheet tends to drift from what the CRM actually records. The rep should still have a say in which panel sits first, because they are the one opening it every morning." } }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="/" aria-label="The Pearson Co. home">
+        <img src="/logo-the-pearson-co.png" alt="The Pearson Co.">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="has-dropdown">
+          <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true">&#9662;</span></button>
+          <div class="dropdown" id="services-menu">
+            <a href="/services/fractional-sales.html">Fractional sales</a>
+            <a href="/services/gcc-market-entry-diagnostic.html">GCC market entry diagnostic</a>
+            <a href="/services/hospitality-tech-market-entry.html">Hospitality tech &amp; market entry</a>
+            <a href="/services/revenue-operations.html">Revenue operations</a>
+            <a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a>
+            <a class="dropdown-all" href="/services/">View all services &#8594;</a>
+          </div>
+        </div>
+        <a href="/blog/">Knowledge Hub</a>
+        <a href="/#about">About</a>
+        <a href="/#contact" class="nav-cta">Book a GCC chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <article class="article-wrap">
+      <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rarr; <a href="/blog/">Knowledge Hub</a> &rarr; <span>A sales rep dashboard</span></nav>
+      <p class="article-eyebrow">Sales reporting, dashboards &amp; forecasting</p>
+      <h1>A sales rep dashboard. <em>Built around today's actions, not the quarter.</em></h1>
+      <p class="article-byline"><a href="/#about"><b>Lauren Pearson</b></a><span class="dot"></span>Founder, The Pearson Co.<span class="dot"></span>30 November 2026<span class="dot"></span>8 min read</p>
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson</a>, Founder of The Pearson Co., a growth and CRM consultant for founder-led and SaaS teams. More on her background at <a href="/#about">the about section</a>.</p>
+
+      <div class="answer-box">A sales rep dashboard should show the handful of things one person needs to act on today: deals needing a next step, anything gone quiet, and the gap to their own number. Team totals and quarter trends belong on a manager's or an executive's screen, not here.</div>
+
+      <div class="prose">
+        <h2>The short answer. <em>One person's actions, not the team's totals.</em></h2>
+        <p>I'm Lauren Pearson, and almost every "sales dashboard" I've been handed to review turns out to be the same screen shown to three different audiences. The executive version has a filter for the whole pipeline, the manager version has a filter for one team, and the rep version has a filter for one name, but the panels underneath are identical. That is the mistake. A rep does not need a smaller slice of the board's numbers. They need a different question answered: not how is the pipeline doing, but what do I personally need to do before I log off today.</p>
+        <p>Pipedrive's CRM Trends Report 2026, a survey of 1,000 US sales and marketing professionals run in June 2026, found nearly four times as many respondents focused on logging calls, emails and meetings as on actually advancing prospect conversations and closing deals. That is a vendor survey, worth treating as directional rather than definitive, but it matches what shows up constantly in rep-level reporting: a dashboard built around activity counts quietly trains a rep to produce more logged activity, not more closed revenue, because that is the number staring back at them every time they open it.</p>
+
+        <h2>How it works in practice. <em>Altitude first, then four panels.</em></h2>
+        <p>Get the altitude right before choosing a single metric. A rep dashboard sits at the level of one person's open pipeline, reviewed daily, not the level of a team's forecast reviewed weekly or a board's trend reviewed quarterly. Confusing the altitudes is how a rep ends up staring at a funnel chart that tells them nothing about which of their eleven open deals needs a call this afternoon.</p>
+        <table>
+          <thead><tr><th>Panel</th><th>What it answers</th></tr></thead>
+          <tbody>
+            <tr><td>Personal target gap</td><td>How far this rep is from their own number, as one figure, not a chart</td></tr>
+            <tr><td>Deals needing action today</td><td>Which open deals have a task, follow-up or reply overdue right now</td></tr>
+            <tr><td>Stalled deals</td><td>Deals flagged by days since the last meaningful touch, not days since the deal was opened</td></tr>
+            <tr><td>Next best deal</td><td>One suggested priority if nothing else is screaming for attention</td></tr>
+          </tbody>
+        </table>
+        <p>The personal target gap belongs at the top, as a single number against a single target, because that is the one figure a rep should be able to recall without looking it up. Everything else on the dashboard exists to explain how that gap might close this week, which is why activity counts, call volume, emails sent, meetings booked, work far better as a secondary panel than as the headline. A rep who hits their number with fewer logged calls than a colleague has not under-performed; they have simply worked more efficiently, and a dashboard that ranks activity volume ahead of the target gap obscures that completely.</p>
+        <p>Stalled-deal flags do more work here than most teams expect. A deal that has sat in the same stage for three weeks with no logged contact is a far better early warning than a pipeline total that still looks healthy because the deal hasn't been marked lost yet. Days-since-last-touch, applied per deal rather than as a single blended average, turns a static list of open opportunities into something a rep can actually triage in under a minute each morning.</p>
+        <p>This needs to refresh close to live, straight from the CRM record rather than a spreadsheet exported once a day. A rep deciding who to call next off numbers that are even half a day stale is working from a pipeline that has already moved, a reply received, a meeting booked, a deal lost, none of which the dashboard yet reflects.</p>
+        <p>None of the four panels mean much if the underlying pipeline stages are inconsistent, a deal sitting in "qualified" for six weeks because nobody moved it, rather than because it genuinely belongs there. The stalled-deal flag in particular depends on reps actually logging contact when it happens, not updating the CRM in a batch at the end of the week. This is the main reason a rep dashboard rollout should start with a short conversation about stage hygiene, not jump straight to panel design, because a beautifully built dashboard sitting on top of an inconsistently updated pipeline will flag the wrong deals as stalled and miss the ones that genuinely are.</p>
+        <p>A weekly review cadence sits alongside the daily view rather than replacing it. The rep checks the dashboard every morning for today's actions; the manager glances at the same four panels once a week, not to take the dashboard over, but to spot a pattern, three stalled deals in a row for one rep, say, worth a conversation before it becomes four or five. Keeping the manager's involvement light is deliberate. The moment a rep's personal dashboard becomes something a manager edits or adds panels to on a whim, it starts drifting back toward the manager's own altitude, which is the exact problem this approach is meant to avoid.</p>
+
+        <h2>What good looks like. <em>A dashboard that gets opened without being told to.</em></h2>
+        <p>A good rep dashboard gets opened before the first call of the day, not pulled up defensively when a manager asks for an update. That difference alone is the clearest sign it is working: a dashboard built for someone else's questions gets opened only when someone else asks the question.</p>
+        <p>I worked with an illustrative eight-person SaaS sales team, not a named client, where the rep-level dashboard had been copied straight from the manager's view with a name filter added. Its top panel was calls logged this week. The rep who led that panel most weeks was, by every pipeline measure, behind on actually advancing deals, several opportunities had gone quiet for over two weeks with no flag anywhere on the screen. Once the dashboard was rebuilt around the four panels above, with the target gap at the top and a stalled-deal flag replacing the raw call count, that same rep's own priorities visibly shifted within the first fortnight, away from volume dialling and toward the specific accounts that had actually stopped responding. No percentage was tracked or claimed here; the change that mattered was behavioural, not a number this would exaggerate into a result.</p>
+        <p>Good also means restraint. A rep dashboard with nine or ten panels is not more useful than one with four, it is simply slower to read at seven in the morning, which is exactly when it needs to be fastest. If a panel cannot be explained in one sentence to someone who has never seen the dashboard before, it is probably competing with the target gap for attention rather than supporting it.</p>
+        <p>Good also shows up at onboarding. A new rep handed the same four-panel structure on their first week, rather than a blank CRM view and a verbal explanation of "how we track things here", starts forming the right habits immediately, checking the target gap and the stalled-deal flag before they have built any bad habits to unlearn. Teams that treat the rep dashboard as something explained once in induction and never referenced again tend to find, six months later, that half the team has quietly reverted to tracking their own pipeline in a personal spreadsheet instead.</p>
+
+        <h2>Pitfalls to avoid. <em>Where rep dashboards quietly stop getting opened.</em></h2>
+        <p>The first and most common pitfall is reusing the manager's or executive's dashboard with a name filter. The panels were designed to answer a different question at a different altitude, and shrinking the audience does not change what the data is actually built to show.</p>
+        <p>The second is rewarding logged activity over deal-advancing action. A dashboard that leads with calls made or emails sent measures effort, not progress, and a rep can hit every activity target on the screen while their actual pipeline quietly stalls behind it.</p>
+        <p>The third is leaving stalled deals invisible. Without a days-since-last-touch flag, a deal can sit untouched for weeks while still appearing, technically, open and healthy, right up until it is marked lost and the warning arrives too late to do anything about it.</p>
+        <p>The fourth is panel sprawl. Every additional metric someone asks to "just add on" competes with the target gap for the rep's first glance, and a dashboard that takes real concentration to read at the start of a busy day will simply stop getting opened at the start of a busy day.</p>
+        <p>The fifth is building it once and never asking the rep who actually uses it whether it still matches how they work. A dashboard frozen at launch drifts out of step with the CRM fields, the sales process and the targets around it within a couple of quarters, usually without anyone noticing until a rep mentions, almost in passing, that they stopped checking it months ago.</p>
+        <p>The sixth is trusting a stalled-deal flag sitting on top of inconsistent stage hygiene. If logging a call or moving a deal stage is something reps do in a batch at the end of the week rather than as it happens, the days-since-last-touch figure is wrong for most of that week, and a wrong flag that gets ignored once tends to get ignored permanently, even after the underlying data improves.</p>
+        <p>Our <a href="/services/sales-dashboards.html">sales dashboard work</a> usually starts at exactly this level, the individual rep's screen, because a pipeline forecast built on dashboards reps have stopped trusting is a forecast built on thin ground no matter how good the chart underneath it looks.</p>
+      </div>
+
+      <section class="faq" aria-label="Frequently asked questions">
+        <h2>Common <em>questions.</em></h2>
+        <details><summary>What should a sales rep's own dashboard show that a manager's dashboard does not?</summary><p>A rep's dashboard should answer one question: what do I need to act on today. That means deals needing a next step, anything gone quiet, and the rep's own gap to target. A manager's dashboard answers a different question, who on the team needs help this week, so it is built around five or six people, not one person's open pipeline.</p></details>
+        <details><summary>How many panels should a sales rep dashboard have?</summary><p>Four is usually enough: the personal target gap, deals needing action today, stalled deals flagged by days since last meaningful touch, and the next best deal to prioritise. Adding more panels past that tends to bury the one number that should get looked at first.</p></details>
+        <details><summary>Should a rep dashboard show team or company-wide numbers?</summary><p>No, or only as a single reference line at most. A rep dashboard loaded with team and company totals turns into a smaller version of the executive dashboard, which answers a board-level question rather than the one a rep actually has to act on between calls.</p></details>
+        <details><summary>How often should a sales rep dashboard refresh?</summary><p>Live or near enough to it, ideally pulling straight from the CRM rather than a spreadsheet someone updates once a day. A rep deciding who to call next off a dashboard that is twelve hours stale is working from a pipeline that has already moved on.</p></details>
+        <details><summary>Who should build a sales rep's dashboard, the rep or revenue operations?</summary><p>Revenue operations or a sales manager should build the structure and the underlying fields, since a rep rebuilding their own view in a spreadsheet tends to drift from what the CRM actually records. The rep should still have a say in which panel sits first, because they are the one opening it every morning.</p></details>
+      </section>
+
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson, Founder of The Pearson Co.</a>, a Dubai-based fractional SaaS sales and GCC market entry consultant.</p>
+
+      <div class="article-cta">
+        <h2>Not sure your reps are looking at the right four numbers? <em>Let's rebuild it.</em></h2>
+        <p>Send me your current dashboard set-up and I'll tell you honestly which panels are earning their place and which ones are just noise.</p>
+        <a class="button" data-track="article_cta_click" href="/#contact">Let's talk <span>&#8593;</span></a>
+      </div>
+
+      <div class="related">
+        <p class="related-label">Related reading</p>
+        <ul>
+          <li><a href="/services/sales-dashboards.html">Sales dashboard services</a></li>
+          <li><a href="/services/sales-pipeline-management.html">Sales pipeline management services</a></li>
+          <li><a href="/blog/sales-manager-dashboard.html">A sales manager dashboard</a></li>
+          <li><a href="/blog/executive-sales-dashboard.html">The executive sales dashboard</a></li>
+          <li><a href="/blog/what-is-a-sales-dashboard.html">What is a sales dashboard?</a></li>
+          <li><a href="/blog/real-time-sales-dashboard.html">Building a real-time sales dashboard</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer><div class="container footer-main"><img src="/logo-the-pearson-co-light.png" alt="The Pearson Co."><p>Real meetings, real pipeline, real customers.</p><div><a href="/services/">Services</a><a href="/blog/">Knowledge Hub</a><a href="/#about">About</a><a href="/#contact">Contact</a></div></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> The Pearson Co.</span><span>Dubai, UAE &middot; Global reach</span><a href="/privacy.html">Privacy</a></div></footer>
+  <a class="whatsapp-float" data-track="whatsapp_click" href="https://wa.me/971585265835?text=Hi%20Lauren%2C%20I%27d%20like%20to%20speak%20about%20working%20with%20The%20Pearson%20Co." target="_blank" rel="noopener" aria-label="Message Lauren on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3.1 1 4.2.8.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.2-.3-.4-.4-.7-.5Z"/></svg></a>
+  <aside class="cookie-banner" id="cookie-banner" aria-label="Cookie choices" hidden>
+    <p><strong>Your privacy matters.</strong> With your permission, this site uses analytics and advertising tools to understand what is useful and improve marketing.</p>
+    <div><button class="cookie-secondary" id="cookie-reject" type="button">Essential only</button><button class="button" id="cookie-accept" type="button">Accept analytics</button></div>
+  </aside>
+  <script src="/tracking-config.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

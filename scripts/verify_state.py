@@ -4,7 +4,13 @@
 Source of truth for progression. Reads content-plan/plan.json (the machine mirror of
 plan.md), checks which records have a published HTML file, and computes:
   - posts_published : how many plan records are live
-  - next_index      : the smallest seq with no published file (the pointer)
+  - next_index      : the smallest seq that is neither published nor intentionally
+                       skipped (the pointer)
+
+A record with status "skipped-duplicate" (set by the Strategist when the intent
+de-duplication check finds it would compete with a page already live) is treated
+as resolved for pointer purposes: it never blocks next_index, and it is not counted
+in posts_published since no page exists for it. See CLAUDE.md "Intent de-duplication".
 
 Usage:
     python scripts/verify_state.py            # report only
@@ -16,6 +22,7 @@ import json, os, sys, datetime
 
 PLAN = "content-plan/plan.json"
 STATE = "build_state.json"
+SKIPPED_STATUS = "skipped-duplicate"
 
 def path_for(rec):
     role = rec.get("role", "authority")
@@ -30,15 +37,22 @@ def main():
     plan = json.load(open(PLAN, encoding="utf-8"))
     plan = sorted(plan, key=lambda r: r["seq"])
 
-    published, missing = [], []
+    published, skipped, missing = [], [], []
     for rec in plan:
-        (published if os.path.exists(path_for(rec)) else missing).append(rec)
+        if os.path.exists(path_for(rec)):
+            published.append(rec)
+        elif rec.get("status") == SKIPPED_STATUS:
+            skipped.append(rec)
+        else:
+            missing.append(rec)
 
     posts_published = len(published)
     next_index = missing[0]["seq"] if missing else (plan[-1]["seq"] + 1 if plan else 1)
     last_slug = published[-1]["url_slug"] if published else None
 
-    print(f"verify_state: {posts_published}/{len(plan)} published. next_index = {next_index}.")
+    print(f"verify_state: {posts_published}/{len(plan)} published, {len(skipped)} skipped-duplicate. next_index = {next_index}.")
+    if skipped:
+        print(f"  Skipped (intent de-duplication): {[r['seq'] for r in skipped]}")
     # warn on gaps (published out of order)
     gap = [r["seq"] for r in published if r["seq"] >= next_index]
     if gap:

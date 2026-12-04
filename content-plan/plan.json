@@ -6497,8 +6497,9 @@
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
-    "month": 11
+    "status": "skipped-duplicate",
+    "month": 11,
+    "skip_reason": "Near-duplicate intent of live post when-to-hire-revops.html (same h2 outline, same angle: when/how to make the first RevOps hire). Skipped 2026-12-04 per CLAUDE.md intent de-duplication rule."
   },
   {
     "seq": 863,
@@ -39408,9 +39409,10 @@
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist or metric list so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "skipped-duplicate",
     "volume_source": "indicative",
-    "month": 11
+    "month": 11,
+    "skip_reason": "Near-duplicate intent of live post sales-kpi-examples.html (same listicle angle: metrics/KPIs worth putting on a dashboard). Skipped 2026-12-04 per CLAUDE.md intent de-duplication rule."
   },
   {
     "seq": 828,

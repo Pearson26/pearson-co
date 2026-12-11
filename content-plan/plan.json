@@ -3001,8 +3001,9 @@
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
-    "month": 11
+    "status": "skipped-duplicate",
+    "month": 11,
+    "skip_reason": "Near-duplicate intent of live post funnel-conversion-benchmarks.html (same benchmark angle: funnel-stage conversion rate numbers, nearly identical h2 outline including \"The headline numbers\" and \"How to read your own data\"). Skipped 2026-12-11 per CLAUDE.md intent de-duplication rule."
   },
   {
     "seq": 610,
@@ -8141,7 +8142,7 @@
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "month": 11
   },
   {
@@ -34504,7 +34505,7 @@
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 11
   },
@@ -40700,7 +40701,7 @@
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist or metric list so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 11
   },

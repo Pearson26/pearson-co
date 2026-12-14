@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRM automation checklist explained | The Pearson Co.</title>
+  <meta name="description" content="A CRM automation checklist covering triggers, ownership, exceptions and review dates, with a worked example showing how to use it before you build anything.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#B784A7">
+  <link rel="canonical" href="https://thepearsonco.com/blog/crm-automation-checklist.html">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="CRM automation checklist explained | The Pearson Co.">
+  <meta property="og:description" content="A CRM automation checklist covering triggers, ownership, exceptions and review dates, with a worked example showing how to use it before you build anything.">
+  <meta property="og:url" content="https://thepearsonco.com/blog/crm-automation-checklist.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://thepearsonco.com/blog/crm-automation-checklist.html#article",
+      "headline": "A CRM automation checklist, and how to use it before you build anything",
+      "description": "A CRM automation checklist covering triggers, ownership, exceptions and review dates, with a worked example showing how to use it before you build anything.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "@type": "Person",
+        "name": "Lauren Pearson",
+        "url": "https://thepearsonco.com/",
+        "sameAs": ["https://www.linkedin.com/in/lpearsonn", "https://www.instagram.com/thepearsonco.dxb"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Pearson Co.",
+        "url": "https://thepearsonco.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thepearsonco.com/logo-the-pearson-co.png"
+        }
+      },
+      "url": "https://thepearsonco.com/blog/crm-automation-checklist.html",
+      "mainEntityOfPage": "https://thepearsonco.com/blog/crm-automation-checklist.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thepearsonco.com/blog/crm-automation-checklist.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepearsonco.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Knowledge Hub", "item": "https://thepearsonco.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "A CRM automation checklist, and how to use it before you build anything", "item": "https://thepearsonco.com/blog/crm-automation-checklist.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thepearsonco.com/blog/crm-automation-checklist.html#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "What should a CRM automation checklist cover?", "acceptedAnswer": { "@type": "Answer", "text": "Six things for every rule: the exact trigger, the action it fires, who owns it, what exceptions exist and how they're handled, what happens when it fails silently, and when it gets reviewed next. Miss any one of these and the automation tends to quietly go wrong within a few months." } },
+        { "@type": "Question", "name": "Should you run the checklist before or after building a CRM automation?", "acceptedAnswer": { "@type": "Answer", "text": "Before. The checklist is a design tool, not an audit tool. Filling it in before you build the rule forces the exception and ownership questions to surface while they're still cheap to answer, rather than after a rule has already misfired against a real customer." } },
+        { "@type": "Question", "name": "Who should own a CRM automation rule?", "acceptedAnswer": { "@type": "Answer", "text": "One named person, not a team and not \"whoever built it originally\". Ownership means that person is the one who gets alerted if the rule fails, and the one responsible for reviewing it on schedule. Shared ownership in practice means no ownership." } },
+        { "@type": "Question", "name": "How often should CRM automations be reviewed using the checklist?", "acceptedAnswer": { "@type": "Answer", "text": "Every six months for anything touching revenue-critical data such as lead routing or deal stage changes, and at minimum annually for everything else. A rule that has not been reviewed against the checklist in over a year is a rule nobody can currently vouch for." } },
+        { "@type": "Question", "name": "What is the most commonly skipped item on a CRM automation checklist?", "acceptedAnswer": { "@type": "Answer", "text": "The exception case. Most rules are designed around the normal path and never asked what should happen for the VIP account, the manual override, or the record that arrives slightly malformed. That gap is where the costliest automation failures tend to originate." } }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="/" aria-label="The Pearson Co. home">
+        <img src="/logo-the-pearson-co.png" alt="The Pearson Co.">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="has-dropdown">
+          <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true">&#9662;</span></button>
+          <div class="dropdown" id="services-menu">
+            <a href="/services/fractional-sales.html">Fractional sales</a>
+            <a href="/services/gcc-market-entry-diagnostic.html">GCC market entry diagnostic</a>
+            <a href="/services/hospitality-tech-market-entry.html">Hospitality tech &amp; market entry</a>
+            <a href="/services/revenue-operations.html">Revenue operations</a>
+            <a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a>
+            <a class="dropdown-all" href="/services/">View all services &#8594;</a>
+          </div>
+        </div>
+        <a href="/blog/">Knowledge Hub</a>
+        <a href="/#about">About</a>
+        <a href="/#contact" class="nav-cta">Book a GCC chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <article class="article-wrap">
+      <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rarr; <a href="/blog/">Knowledge Hub</a> &rarr; <span>A CRM automation checklist, and how to use it before you build anything</span></nav>
+      <p class="article-eyebrow">CRM Automation &amp; Workflow</p>
+      <h1>A CRM automation checklist. <em>Fill it in before you build, not after it breaks.</em></h1>
+      <p class="article-byline"><a href="/#about"><b>Lauren Pearson</b></a><span class="dot"></span>Founder, The Pearson Co.<span class="dot"></span>14 December 2026<span class="dot"></span>6 min read</p>
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson</a>, Founder of The Pearson Co. More on her background at <a href="/#about">the about section</a>.</p>
+
+      <div class="answer-box">A CRM automation checklist records six things for every rule before it ships: the exact trigger, the action, the named owner, the known exceptions, what happens on silent failure, and the next review date. Used before you build, not after something breaks, it catches the gaps that normally only surface once a real customer has already fallen through them.</div>
+
+      <div class="prose">
+        <h2>What the template covers. <em>Six fields, filled in before you build anything.</em></h2>
+        <p>Most CRM automation gets built from a single sentence: "when a lead comes in, assign it to the right rep." That sentence is enough to build the rule. It is not enough to keep the rule working six months later, because it says nothing about what happens when the lead arrives malformed, when two reps should both get it, or when the rule itself breaks and nobody notices for a week. The checklist exists to force those answers out before the rule goes live, while they're still cheap to think through.</p>
+        <table>
+          <tr><th>Field</th><th>What to write</th></tr>
+          <tr><td>Trigger</td><td>The exact event, field change or threshold that fires the rule, stated precisely enough that two people would build the same thing from it</td></tr>
+          <tr><td>Action</td><td>What actually happens: a field update, an assignment, a notification, a status change</td></tr>
+          <tr><td>Owner</td><td>One named person, not a team, responsible for this rule specifically</td></tr>
+          <tr><td>Exceptions</td><td>The cases the normal trigger doesn't cover: VIP accounts, manual overrides, records missing a required field</td></tr>
+          <tr><td>Failure behaviour</td><td>What happens if the rule doesn't fire, and who is alerted when it doesn't</td></tr>
+          <tr><td>Review date</td><td>When this rule gets checked against reality again, six months for anything revenue-critical</td></tr>
+        </table>
+
+        <h2>How to use it. <em>Before the build, not as an audit afterwards.</em></h2>
+        <p>Fill in the template as a design step, before a single rule is built in the CRM itself. The trigger and action fields are usually easy; most teams can write those in a minute. The exceptions field is where the real value sits, and it is also the field people are most tempted to leave blank or write "none" into without actually checking. There is almost always at least one exception once you ask the question properly: a named account that needs different handling, a source that sends data in a slightly different shape, a manual override someone relies on that nobody wrote down anywhere.</p>
+        <p>Owner and review date exist for the same reason: automation that nobody is accountable for drifts silently. A rule built two years ago by someone who has since left the business, with no review date and no current owner, is not really an automation any more. It is an assumption the team is making about their own CRM, unverified and ageing by the day.</p>
+        <p>If you're running this against an existing CRM rather than a new build, don't try to checklist every rule in one sitting. Start with whatever touches revenue most directly, lead assignment, deal stage changes, renewal reminders, and work outward from there. A rule that just tidies a tag or updates a last-contacted date can wait. One that decides which rep speaks to which customer cannot.</p>
+
+        <h2>A worked example. <em>Where a missing owner field let a failure go unnoticed for two months.</em></h2>
+        <p>A boutique management consultancy I worked with, illustrative rather than a named client, had a tidy automation flagging any deal with no logged activity for fourteen days, pinging the assigned rep to follow up before it went cold. It had quietly done its job for the best part of a year. Then a routine CRM field rename, done for an unrelated reporting project, broke the condition the rule depended on, and the flag simply stopped firing. Nobody built that rule with an owner named against it, and nobody had set a review date, so there was no single person whose job it was to notice the silence.</p>
+        <p>It took eight weeks for the gap to surface, and it surfaced the hard way: a quarterly forecast review where several deals the team had assumed were still live turned out to have gone cold a month earlier, with no follow-up and no flag to say so. Running the checklist retroactively showed exactly where the design had failed. The trigger and action fields had been filled in properly at the start. Owner and failure behaviour had been left blank, on the assumption that a working rule doesn't need either, which is true right up until the rule stops working.</p>
+        <p>The fix was not a cleverer automation. It was naming one person accountable for that specific rule, adding a simple second check that alerts the owner if the flag hasn't fired against any deal in a given week, which is itself a sign the rule has broken rather than that the pipeline is unusually healthy, and setting a six-month review date against it. The pattern generalises past this one rule: an automation with no owner and no failure check is not more reliable than a manual process, it is just quieter about the moment it fails.</p>
+      </div>
+
+      <section class="faq" aria-label="Frequently asked questions">
+        <h2>Common <em>questions.</em></h2>
+        <details><summary>What should a CRM automation checklist cover?</summary><p>Six things for every rule: the exact trigger, the action it fires, who owns it, what exceptions exist and how they're handled, what happens when it fails silently, and when it gets reviewed next. Miss any one of these and the automation tends to quietly go wrong within a few months.</p></details>
+        <details><summary>Should you run the checklist before or after building a CRM automation?</summary><p>Before. The checklist is a design tool, not an audit tool. Filling it in before you build the rule forces the exception and ownership questions to surface while they're still cheap to answer, rather than after a rule has already misfired against a real customer.</p></details>
+        <details><summary>Who should own a CRM automation rule?</summary><p>One named person, not a team and not "whoever built it originally". Ownership means that person is the one who gets alerted if the rule fails, and the one responsible for reviewing it on schedule. Shared ownership in practice means no ownership.</p></details>
+        <details><summary>How often should CRM automations be reviewed using the checklist?</summary><p>Every six months for anything touching revenue-critical data such as lead routing or deal stage changes, and at minimum annually for everything else. A rule that has not been reviewed against the checklist in over a year is a rule nobody can currently vouch for.</p></details>
+        <details><summary>What is the most commonly skipped item on a CRM automation checklist?</summary><p>The exception case. Most rules are designed around the normal path and never asked what should happen for the VIP account, the manual override, or the record that arrives slightly malformed. That gap is where the costliest automation failures tend to originate.</p></details>
+      </section>
+
+      <div class="article-cta">
+        <h2>Not sure what your CRM is quietly skipping?</h2>
+        <p>Walk me through your current rules and I'll tell you honestly where the exception case is likely hiding.</p>
+        <a class="button" data-track="article_cta_click" href="/#contact">Let's talk <span>&#8593;</span></a>
+      </div>
+
+      <div class="related">
+        <p class="related-label">Related reading</p>
+        <ul>
+          <li><a href="/services/crm-automation.html">CRM automation services</a></li>
+          <li><a href="/services/crm-consulting.html">CRM consulting</a></li>
+          <li><a href="/blog/crm-automation-best-practices.html">CRM automation best practices</a></li>
+          <li><a href="/blog/crm-automation-mistakes.html">CRM automation mistakes</a></li>
+          <li><a href="/blog/what-is-crm-automation.html">What is CRM automation</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer><div class="container footer-main"><img src="/logo-the-pearson-co-light.png" alt="The Pearson Co."><p>Real meetings, real pipeline, real customers.</p><div><a href="/services/">Services</a><a href="/blog/">Knowledge Hub</a><a href="/#about">About</a><a href="/#contact">Contact</a></div></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> The Pearson Co.</span><span>Dubai, UAE &middot; Global reach</span><a href="/privacy.html">Privacy</a></div></footer>
+  <a class="whatsapp-float" data-track="whatsapp_click" href="https://wa.me/971585265835?text=Hi%20Lauren%2C%20I%27d%20like%20to%20speak%20about%20working%20with%20The%20Pearson%20Co." target="_blank" rel="noopener" aria-label="Message Lauren on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3.1 1 4.2.8.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.2-.3-.4-.4-.7-.5Z"/></svg></a>
+  <aside class="cookie-banner" id="cookie-banner" aria-label="Cookie choices" hidden>
+    <p><strong>Your privacy matters.</strong> With your permission, this site uses analytics and advertising tools to understand what is useful and improve marketing.</p>
+    <div><button class="cookie-secondary" id="cookie-reject" type="button">Essential only</button><button class="button" id="cookie-accept" type="button">Accept analytics</button></div>
+  </aside>
+  <script src="/tracking-config.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Setting Up Reporting in a New CRM | The Pearson Co.</title>
+  <meta name="description" content="CRM reporting setup in the right order: fields and data hygiene first, then pipeline, forecast and rep views. The sequence that stops reports needing a rebuild.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#B784A7">
+  <link rel="canonical" href="https://thepearsonco.com/blog/reporting-in-a-new-crm.html">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Setting Up Reporting in a New CRM | The Pearson Co.">
+  <meta property="og:description" content="CRM reporting setup in the right order: fields and data hygiene first, then pipeline, forecast and rep views. The sequence that stops reports needing a rebuild.">
+  <meta property="og:url" content="https://thepearsonco.com/blog/reporting-in-a-new-crm.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://thepearsonco.com/blog/reporting-in-a-new-crm.html#article",
+      "headline": "Setting up reporting in a new CRM, in the order that actually holds",
+      "description": "CRM reporting setup in the right order: fields and data hygiene first, then pipeline, forecast and rep views. The sequence that stops reports needing a rebuild.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "author": {
+        "@type": "Person",
+        "name": "Lauren Pearson",
+        "url": "https://thepearsonco.com/",
+        "sameAs": ["https://www.linkedin.com/in/lpearsonn", "https://www.instagram.com/thepearsonco.dxb"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Pearson Co.",
+        "url": "https://thepearsonco.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thepearsonco.com/logo-the-pearson-co.png"
+        }
+      },
+      "url": "https://thepearsonco.com/blog/reporting-in-a-new-crm.html",
+      "mainEntityOfPage": "https://thepearsonco.com/blog/reporting-in-a-new-crm.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thepearsonco.com/blog/reporting-in-a-new-crm.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepearsonco.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Knowledge Hub", "item": "https://thepearsonco.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Setting up reporting in a new CRM", "item": "https://thepearsonco.com/blog/reporting-in-a-new-crm.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thepearsonco.com/blog/reporting-in-a-new-crm.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the first step when setting up CRM reporting?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Fixing the fields and data hygiene the reports will draw from, before building a single report. A report built on inconsistent deal stages, duplicate records or an unclear owner field will look wrong in a way that's hard to diagnose later, because the problem is in the data a report is reading, not the report itself." }
+        },
+        {
+          "@type": "Question",
+          "name": "Should pipeline or forecast reporting be built first in a new CRM?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pipeline first. A forecast report is built on top of pipeline data and a defined set of forecast categories, so building it before the pipeline view is reliable just reproduces the same errors one layer further up. Get a trusted pipeline view live, confirm it against what the sales team already knows to be true, then build the forecast on top of it." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it a mistake to recreate the old CRM's reports exactly in the new one?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Often, yes. A migration is the one point where rebuilding every report from scratch is cheaper than doing it later, and it's also the best opportunity to drop reports nobody actually opened in the old system. Recreating a report purely because it existed before usually just carries an old mistake, a wrong metric definition or an outdated stage name, into the new CRM unexamined." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should have access to which CRM reports?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Tiered by audience, not thrown open to everyone by default. Reps need their own pipeline and activity view, managers need a team roll-up, and leadership needs a small set of trusted top-line numbers. Giving everyone edit access to every report is how two versions of the same number end up circulating within a month." }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to set up reporting properly in a new CRM?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Longer than building the reports themselves, because most of the time goes into fixing the data and agreeing definitions before anything gets built. For a founder-led team, a week spent on field hygiene and definitions before touching the reporting module is realistic, and it is time that gets repaid the first time someone asks why two reports disagree and the answer is immediate rather than a multi-day investigation." }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="/" aria-label="The Pearson Co. home">
+        <img src="/logo-the-pearson-co.png" alt="The Pearson Co.">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="has-dropdown">
+          <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true">&#9662;</span></button>
+          <div class="dropdown" id="services-menu">
+            <a href="/services/fractional-sales.html">Fractional sales</a>
+            <a href="/services/gcc-market-entry-diagnostic.html">GCC market entry diagnostic</a>
+            <a href="/services/hospitality-tech-market-entry.html">Hospitality tech &amp; market entry</a>
+            <a href="/services/revenue-operations.html">Revenue operations</a>
+            <a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a>
+            <a class="dropdown-all" href="/services/">View all services &#8594;</a>
+          </div>
+        </div>
+        <a href="/blog/">Knowledge Hub</a>
+        <a href="/#about">About</a>
+        <a href="/#contact" class="nav-cta">Book a GCC chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <article class="article-wrap">
+      <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rarr; <a href="/blog/">Knowledge Hub</a> &rarr; <span>Setting up reporting in a new CRM</span></nav>
+      <p class="article-eyebrow">Sales Reporting, Dashboards &amp; Forecasting</p>
+      <h1>Setting up reporting in a new CRM. <em>The order that stops a rebuild later.</em></h1>
+      <p class="article-byline"><a href="/#about"><b>Lauren Pearson</b></a><span class="dot"></span>Founder, The Pearson Co.<span class="dot"></span>21 December 2026<span class="dot"></span>8 min read</p>
+
+      <div class="answer-box">CRM reporting setup works in a specific order: fix the fields and data hygiene the reports will read from first, then build a trusted pipeline view, then forecast on top of it, then tier access by audience. Skipping ahead to dashboards before the data underneath them is clean produces reports that look finished but can't be trusted.</div>
+
+      <div class="prose">
+        <h2>The short answer. <em>Fix the data before you build the view.</em></h2>
+        <p>I'm Lauren Pearson, and almost every new-CRM reporting project I see starts the same way: someone opens the reporting module on day one, excited to rebuild the dashboards from the old system, before anyone has checked whether the fields those dashboards depend on are even filled in consistently. The dashboard is the easy, visible part. The data underneath it is the part that actually determines whether anyone trusts the number it shows.</p>
+        <p>This piece is specifically about that build order for a CRM that's new, whether newly implemented or newly migrated into. For the metrics worth putting on a dashboard once the order is right, our guide to <a href="/blog/crm-dashboard-metrics.html">CRM dashboard metrics</a> covers which numbers earn a panel of their own; this one is about the sequence that gets you there without a rebuild three months in.</p>
+
+        <h2>How it works in practice. <em>Four layers, built in order.</em></h2>
+        <p>Start with the fields themselves. Every report eventually reads from a small set of core fields: deal stage, deal owner, close date, deal value and whatever custom field distinguishes a lead's source or segment. Confirm each one has a single, agreed definition before building a single report against it. A "stage" field with six names for what are really three stages, left over from however the old system or a rushed setup defined them, will make every report built on top of it wrong in a way nobody can quickly explain.</p>
+        <p>Next, clean the data that already exists in those fields, not just the field definitions. A new CRM populated by an import from a spreadsheet or an old system typically carries duplicate records, blank owner fields and deals sitting in a stage they left months ago. Salesforce's own research, published in September 2025, found only 35% of sales professionals completely trust their company's data, and the gap between a correct field definition and a report people actually believe is almost always sitting in exactly this kind of uncleaned legacy data, not in the report design.</p>
+        <p>Validity's 2025 State of CRM Data Management report, which surveyed 602 CRM users and administrators across the US, UK and Australia, makes a similar point from a different angle: data quality, not dashboard design, is consistently the thing sales and ops teams name as the actual limit on reporting they can trust. That finding matches what a new-CRM project surfaces almost every time. The reporting module is rarely the hard part; the data feeding it, inherited from however the old system or the initial setup handled it, is.</p>
+        <p>Third, build the pipeline view and have the sales team sanity-check it against what they already know to be true before it becomes the reporting system of record. If the pipeline report says forty open deals and the team can only name thirty they recognise as live, that gap is the signal to go back to the data, not to publish the report and investigate the mismatch later once someone else has already acted on the wrong number.</p>
+        <p>Only once the pipeline view holds up does forecast reporting get built on top of it, using an agreed set of forecast categories, commit, best case, pipeline, applied consistently by every rep rather than defined loosely enough that one rep's commit means something different from another's.</p>
+        <p>Last, decide who sees what before the first dashboard goes live, not afterwards as an access request comes in. A rep's own pipeline view, a manager's team roll-up and a leadership summary are three different reports, not one report with everyone's permissions widened to match whoever asks loudest. Deciding this after reports are already circulating tends to end with broader access than anyone actually intended, because tightening access after the fact always feels like taking something away.</p>
+
+        <h2>The build sequence. <em>What to build, and what it depends on.</em></h2>
+        <table>
+          <thead><tr><th>Layer</th><th>Depends on</th><th>Common mistake</th></tr></thead>
+          <tbody>
+            <tr><td>Field definitions</td><td>Agreement across sales, finance and whoever reads the reports</td><td>Left as the default field set from setup, never revisited</td></tr>
+            <tr><td>Data hygiene</td><td>A clean pass through duplicates, blanks and stale stages</td><td>Skipped because the CRM is "new" and assumed to be clean by default</td></tr>
+            <tr><td>Pipeline reporting</td><td>Clean fields and a sales team sanity-check</td><td>Published before the sanity-check, then quietly distrusted</td></tr>
+            <tr><td>Forecast reporting</td><td>A trusted pipeline view and agreed forecast categories</td><td>Built first, on the assumption pipeline reporting is "basically the same thing"</td></tr>
+            <tr><td>Tiered access by audience</td><td>A decided view per audience: rep, manager, leadership</td><td>Everyone given the same dashboard, so nobody gets the view that actually fits their job</td></tr>
+          </tbody>
+        </table>
+
+        <h2>What good looks like. <em>Reports nobody has to double-check.</em></h2>
+        <p>Reporting set up in the right order produces a specific, checkable sign: when two people pull up the same number from two different reports, it matches, because both are reading from the same clean fields rather than two slightly different legacy definitions that happened to survive the migration. Gartner's own analytics dashboard framework for sales operations leaders, published in March 2025, makes a version of this same point: a dashboard's value depends on the data discipline behind it, not primarily on how it's laid out.</p>
+        <p>Access is tiered deliberately. A rep sees their own pipeline and activity, a manager sees a team roll-up, and leadership sees a small set of top-line numbers they can act on without wading through every rep's individual deals. Nobody with a casual need to glance at a number has edit access to the report feeding it, which is the single easiest way two conflicting versions of the same figure start circulating.</p>
+        <p>One more quieter sign: nobody needs to ask which report is the current one. In a lot of founder-led teams moving to a new CRM, the old spreadsheet-based report keeps running in parallel for a few weeks out of habit, which is fine as a transition but becomes a problem the moment the two start to disagree and nobody has said which one wins. Setting an explicit cut-over date, after which the spreadsheet is retired rather than quietly kept "just in case", removes that ambiguity before it has the chance to cause an argument in a pipeline review.</p>
+
+        <h2>How Lauren would decide. <em>The migration that kept the old mistake.</em></h2>
+        <p>A professional services firm I worked with, illustrative rather than a named client, moved to a new CRM and asked for the pipeline dashboard to be rebuilt "exactly like the old one" in the first week, because the team already knew how to read it. I pushed back on doing that immediately, and it turned out to matter: the old dashboard's "Qualified" stage had quietly become a dumping ground for anything a rep wasn't sure how to categorise, a problem everyone on the team already half-knew about but had never had a reason to fix.</p>
+        <p>Rebuilding the same dashboard in the new CRM, unexamined, would have carried that same dumping-ground stage straight across, just with a cleaner-looking chart around it. Instead, we spent four days on stage definitions and a one-off data clean before building anything, which the team initially experienced as a delay. The pipeline report that came out the other side showed a genuinely different, smaller number of deals in the equivalent stage, and for the first time in over a year the number matched what the sales manager actually believed was live.</p>
+        <p>My rule from that case: a CRM migration is the cheapest point at which to fix a bad report definition, because nobody has built three months of habits around the new system yet. Rebuilding the old report exactly as it was skips that one-time opportunity and reinstalls the same quiet mistake in a fresh coat of paint. If the reporting gap turns out to be wider than a field clean-up can fix, that's usually a sign the <a href="/blog/what-is-a-sales-dashboard.html">dashboard needs rebuilding around how the team actually sells</a>, not patched again on top of the same structure.</p>
+
+        <h2>Pitfalls to avoid. <em>Where new-CRM reporting goes wrong.</em></h2>
+        <p>Building dashboards before fixing the fields they read from is the single biggest mistake, and it's the one this whole piece has been about. A clean-looking chart built on inconsistent data is worse than no chart at all, because it looks authoritative while quietly being wrong.</p>
+        <p>Giving broad edit access to reports "to be helpful" is the second. The more people who can adjust a filter or a formula on a shared report, the more versions of the same number end up in circulation within a few weeks, each defended by whoever last touched it. Tiered, mostly read-only access by audience avoids this almost entirely.</p>
+        <p>Treating the reporting setup as finished once the dashboards are live is the third. A new CRM's field definitions and data hygiene need a follow-up check at thirty and ninety days, because the habits that keep data clean take a full quarter or two to settle in, and small drift in those early months is far cheaper to correct than drift nobody noticed for a year.</p>
+        <p>Importing historical data without deciding what to do with its old field values is the fourth, and it's specific to a migration rather than a brand-new CRM with no history. A deal stage, a lead source or an owner field from the old system rarely maps one-to-one onto the new one's categories, and leaving the mapping loose, letting the import tool guess, means every historical report carries an invisible translation error that only surfaces months later when someone compares a trend line against what they remember actually happening.</p>
+      </div>
+
+      <section class="faq" aria-label="Frequently asked questions">
+        <h2>Common <em>questions.</em></h2>
+        <details><summary>What is the first step when setting up CRM reporting?</summary><p>Fixing the fields and data hygiene the reports will draw from, before building a single report. A report built on inconsistent deal stages, duplicate records or an unclear owner field will look wrong in a way that's hard to diagnose later, because the problem is in the data a report is reading, not the report itself.</p></details>
+        <details><summary>Should pipeline or forecast reporting be built first in a new CRM?</summary><p>Pipeline first. A forecast report is built on top of pipeline data and a defined set of forecast categories, so building it before the pipeline view is reliable just reproduces the same errors one layer further up. Get a trusted pipeline view live, confirm it against what the sales team already knows to be true, then build the forecast on top of it.</p></details>
+        <details><summary>Is it a mistake to recreate the old CRM's reports exactly in the new one?</summary><p>Often, yes. A migration is the one point where rebuilding every report from scratch is cheaper than doing it later, and it's also the best opportunity to drop reports nobody actually opened in the old system. Recreating a report purely because it existed before usually just carries an old mistake, a wrong metric definition or an outdated stage name, into the new CRM unexamined.</p></details>
+        <details><summary>Who should have access to which CRM reports?</summary><p>Tiered by audience, not thrown open to everyone by default. Reps need their own pipeline and activity view, managers need a team roll-up, and leadership needs a small set of trusted top-line numbers. Giving everyone edit access to every report is how two versions of the same number end up circulating within a month.</p></details>
+        <details><summary>How long does it take to set up reporting properly in a new CRM?</summary><p>Longer than building the reports themselves, because most of the time goes into fixing the data and agreeing definitions before anything gets built. For a founder-led team, a week spent on field hygiene and definitions before touching the reporting module is realistic, and it is time that gets repaid the first time someone asks why two reports disagree and the answer is immediate rather than a multi-day investigation.</p></details>
+      </section>
+
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson, Founder of The Pearson Co.</a>, a Dubai-based fractional SaaS sales and GCC market entry consultant.</p>
+
+      <div class="article-cta">
+        <h2>New CRM, and the reporting still feels borrowed from the old one? <em>Let's rebuild it in order.</em></h2>
+        <p>Tell me which reports you're trying to carry across, and we'll work out what's worth rebuilding properly versus what should be left behind.</p>
+        <a class="button" data-track="article_cta_click" href="/#contact">Let's talk <span>&#8593;</span></a>
+      </div>
+
+      <div class="related">
+        <p class="related-label">Related reading</p>
+        <ul>
+          <li><a href="/services/sales-dashboards.html">Sales dashboard, reporting &amp; forecasting services</a></li>
+          <li><a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a></li>
+          <li><a href="/blog/crm-dashboard-metrics.html">CRM dashboard metrics</a></li>
+          <li><a href="/blog/sales-reporting-best-practices.html">Sales reporting best practices</a></li>
+          <li><a href="/blog/what-is-a-sales-dashboard.html">What is a sales dashboard?</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer><div class="container footer-main"><img src="/logo-the-pearson-co-light.png" alt="The Pearson Co."><p>Real meetings, real pipeline, real customers.</p><div><a href="/services/">Services</a><a href="/blog/">Knowledge Hub</a><a href="/#about">About</a><a href="/#contact">Contact</a></div></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> The Pearson Co.</span><span>Dubai, UAE &middot; Global reach</span><a href="/privacy.html">Privacy</a></div></footer>
+  <a class="whatsapp-float" data-track="whatsapp_click" href="https://wa.me/971585265835?text=Hi%20Lauren%2C%20I%27d%20like%20to%20speak%20about%20working%20with%20The%20Pearson%20Co." target="_blank" rel="noopener" aria-label="Message Lauren on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3.1 1 4.2.8.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.2-.3-.4-.4-.7-.5Z"/></svg></a>
+  <aside class="cookie-banner" id="cookie-banner" aria-label="Cookie choices" hidden>
+    <p><strong>Your privacy matters.</strong> With your permission, this site uses analytics and advertising tools to understand what is useful and improve marketing.</p>
+    <div><button class="cookie-secondary" id="cookie-reject" type="button">Essential only</button><button class="button" id="cookie-accept" type="button">Accept analytics</button></div>
+  </aside>
+  <script src="/tracking-config.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

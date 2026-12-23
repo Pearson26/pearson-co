@@ -8988,8 +8988,9 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
-    "month": 11
+    "status": "skipped-duplicate",
+    "month": 11,
+    "skip_reason": "Near-duplicate intent of live post revops-implementation-roadmap.html (same angle: how to approach/execute a RevOps project, with the same audit/align/consolidate/report phased rollout already covering the execution sequence this record would have targeted). Skipped 2026-12-23 per CLAUDE.md intent de-duplication rule."
   },
   {
     "seq": 3,
@@ -15874,8 +15875,9 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
-    "month": 11
+    "status": "skipped-duplicate",
+    "month": 11,
+    "skip_reason": "Near-duplicate intent of live post what-is-customer-journey-mapping.html (same primary query intent: a plain definition and explanation of customer journey mapping; existing post already runs 2,276 words covering the definition, revenue case and five-step process). Skipped 2026-12-23 per CLAUDE.md intent de-duplication rule."
   },
   {
     "seq": 290,
@@ -28101,7 +28103,7 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist or template so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 11
   },
@@ -36660,7 +36662,7 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 12
   },
@@ -41086,7 +41088,7 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist or metric list so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 12
   },

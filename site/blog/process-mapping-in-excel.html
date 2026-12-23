@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Process Mapping in Excel, Done Properly | The Pearson Co.</title>
+  <meta name="description" content="Process mapping in Excel works for simple, single-team processes if you build it on a grid, skip SmartArt for anything with branches, and know when to move on.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#B784A7">
+  <link rel="canonical" href="https://thepearsonco.com/blog/process-mapping-in-excel.html">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Process Mapping in Excel, Done Properly | The Pearson Co.">
+  <meta property="og:description" content="Process mapping in Excel works for simple, single-team processes if you build it on a grid, skip SmartArt for anything with branches, and know when to move on.">
+  <meta property="og:url" content="https://thepearsonco.com/blog/process-mapping-in-excel.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/blog.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://thepearsonco.com/blog/process-mapping-in-excel.html#article",
+      "headline": "Process mapping in Excel, and when the grid stops being enough",
+      "description": "Process mapping in Excel works for simple, single-team processes if you build it on a grid, skip SmartArt for anything with branches, and know when to move on.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "author": {
+        "@type": "Person",
+        "name": "Lauren Pearson",
+        "url": "https://thepearsonco.com/",
+        "sameAs": ["https://www.linkedin.com/in/lpearsonn", "https://www.instagram.com/thepearsonco.dxb"]
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "The Pearson Co.",
+        "url": "https://thepearsonco.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://thepearsonco.com/logo-the-pearson-co.png"
+        }
+      },
+      "url": "https://thepearsonco.com/blog/process-mapping-in-excel.html",
+      "mainEntityOfPage": "https://thepearsonco.com/blog/process-mapping-in-excel.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://thepearsonco.com/blog/process-mapping-in-excel.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thepearsonco.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Knowledge Hub", "item": "https://thepearsonco.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Process mapping in Excel", "item": "https://thepearsonco.com/blog/process-mapping-in-excel.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://thepearsonco.com/blog/process-mapping-in-excel.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you make a process map in Excel?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, using the grid as alignment guides and the Insert Shapes gallery for boxes, diamonds and connectors, or SmartArt's Process layouts for a simple sequential list. It works well for a single-team process with few decision points, and gets harder to maintain once branches, swimlanes or more than about fifteen steps are involved." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Excel have a swimlane template for process mapping?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Excel has no native swimlane template, unlike Visio's Cross-Functional Flowchart. A workable substitute is a table with one column per team or role, shapes placed inside the column belonging to whoever performs that step, and connector arrows drawn to cross columns only where work genuinely changes hands." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between SmartArt and shapes for an Excel process map?",
+          "acceptedAnswer": { "@type": "Answer", "text": "SmartArt's Process layouts auto-arrange a simple, linear sequence and are quick to build, but they cannot show a decision point with two different paths. The Shapes gallery, used with the Alt-key snap-to-grid, gives full control over branches, loops and swimlane-style columns, at the cost of more manual layout work." }
+        },
+        {
+          "@type": "Question",
+          "name": "When should a process move out of Excel and into a dedicated tool?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Once the map needs more than two or three decision branches, more than one swimlane, or regular editing by more than one person at a time. At that point a dedicated diagramming tool's connectors, templates and co-authoring save more time than Excel's familiarity is worth, and Excel starts actively working against the map rather than for it." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you keep an Excel process map from breaking when it is edited?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Group every shape and its connectors before sharing the file, and insert or delete whole rows and columns rather than dragging individual cells, which is what detaches a connector from the shape it was pointing to. Keeping the underlying grid untouched after the map is built is what actually prevents drift." }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="/" aria-label="The Pearson Co. home">
+        <img src="/logo-the-pearson-co.png" alt="The Pearson Co.">
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <div class="has-dropdown">
+          <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true">&#9662;</span></button>
+          <div class="dropdown" id="services-menu">
+            <a href="/services/fractional-sales.html">Fractional sales</a>
+            <a href="/services/gcc-market-entry-diagnostic.html">GCC market entry diagnostic</a>
+            <a href="/services/hospitality-tech-market-entry.html">Hospitality tech &amp; market entry</a>
+            <a href="/services/revenue-operations.html">Revenue operations</a>
+            <a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a>
+            <a class="dropdown-all" href="/services/">View all services &#8594;</a>
+          </div>
+        </div>
+        <a href="/blog/">Knowledge Hub</a>
+        <a href="/#about">About</a>
+        <a href="/#contact" class="nav-cta">Book a GCC chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="article-main">
+    <article class="article-wrap">
+      <nav class="article-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> &rarr; <a href="/blog/">Knowledge Hub</a> &rarr; <span>Process mapping in Excel</span></nav>
+      <p class="article-eyebrow">Process mapping &amp; SOP creation</p>
+      <h1>Process mapping in Excel. <em>When the grid is enough, and when it isn't.</em></h1>
+      <p class="article-byline"><a href="/#about"><b>Lauren Pearson</b></a><span class="dot"></span>Founder, The Pearson Co.<span class="dot"></span>23 December 2026<span class="dot"></span>7 min read</p>
+
+      <div class="answer-box">A process map in Excel works by using the cell grid for alignment and the Insert Shapes gallery for boxes, diamonds and connectors, or SmartArt's Process layouts for a simple straight-line sequence. It holds up well for one team and a handful of decisions, and starts working against you once branches, swimlanes or shared editing enter the picture.</div>
+
+      <div class="prose">
+        <h2>The short answer. <em>Excel maps a sequence; it doesn't manage one.</em></h2>
+        <p>I'm Lauren Pearson, and the most common reason a team ends up mapping a process in Excel is not that it's the right tool, it's that everyone already has it open. There's no new licence to buy, no login to request, and no learning curve. For a genuinely simple process, a handover between two people with no more than two or three decisions in it, that's a perfectly reasonable reason to use it.</p>
+        <p>The honest limitation is structural, not cosmetic. Excel was built for numbers in cells, not for connected diagrams, so everything that makes a process map useful, consistent alignment, connectors that stay attached when something moves, swimlanes that separate who does what, has to be built by hand against a tool that doesn't natively support any of it. Our broader guide to <a href="/blog/how-to-create-a-process-map.html">creating a process map</a> covers the sequencing work that matters whatever software draws the final diagram; this piece is specifically about doing that inside Excel without the map falling apart the first time someone edits it.</p>
+
+        <h2>How it works in practice. <em>Grid, shapes, then columns as lanes.</em></h2>
+        <p>Start with the grid, not a blank canvas. Excel's cells act as a free alignment guide: holding Alt while drawing or dragging a shape snaps it to the nearest cell edge, which is the single easiest way to keep a hand-built diagram looking deliberate rather than scattered. Set a consistent row height and column width across the sheet area you're using for the map before adding a single shape, so the grid you're snapping to is actually uniform.</p>
+        <p>For a simple, strictly linear sequence with no branches, SmartArt's Process layouts (Insert, SmartArt, Process) are the fastest route. Type each step into the text pane and SmartArt arranges and connects the boxes automatically, resizing everything to fit as you add steps. The trade-off is real: SmartArt has no native way to show a decision point with two different outcomes, so the moment a process needs a "yes, no" branch, SmartArt stops being the right tool and the Shapes gallery takes over.</p>
+        <p>For anything with a decision in it, build from the Shapes gallery directly: a rounded rectangle for start and end, a plain rectangle for each activity, a diamond for every decision, and the line connector tool (not a plain line) for the arrows between them, so connectors stay attached to a shape if it's later moved rather than becoming a stray line pointing at empty space. Label every decision diamond's two exits clearly; a diamond with an unlabelled branch is the single most common source of confusion when someone else opens the file six months later.</p>
+        <p>There is no native swimlane template in Excel, unlike Visio's purpose-built Cross-Functional Flowchart. The practical substitute is a table: one column per team or role, each step's shape placed in the column belonging to whoever performs it, and connectors drawn to cross columns only where work genuinely changes hands between people. It's more manual than a real swimlane tool, but it does the same job of making handoffs visible instead of implied.</p>
+        <p>Colour is worth using sparingly rather than decoratively. Conditional formatting applied to a shape's fill, or simply a consistent manual fill colour by lane, lets a reader tell at a glance which team owns which block of the process without re-reading every label. Keep the palette to three or four colours at most; a map with one colour per individual step, rather than per lane or per status, adds visual noise without adding any information a reader can actually use.</p>
+
+        <h2>SmartArt or Shapes. <em>Which one actually fits the process.</em></h2>
+        <table>
+          <thead><tr><th>Approach</th><th>Best for</th><th>Where it breaks down</th></tr></thead>
+          <tbody>
+            <tr><td>SmartArt Process layout</td><td>A short, strictly linear sequence with no decisions</td><td>Any branch, loop, or more than roughly seven or eight steps</td></tr>
+            <tr><td>Shapes gallery, single lane</td><td>One team's process with a few decision points</td><td>A process that crosses more than one team or role</td></tr>
+            <tr><td>Shapes gallery, table-as-swimlanes</td><td>A process that hands off between teams, documented inside Excel by necessity</td><td>More than two or three handoffs, or more than one person needing to edit at once</td></tr>
+          </tbody>
+        </table>
+        <p>Most processes a founder-led team first tries to map belong in the middle row: one main owner, a couple of decision points, nothing that genuinely needs a swimlane. That's exactly the case Excel handles well. Reach for the table-as-swimlanes approach only when the process truly crosses teams and a dedicated tool genuinely isn't available yet.</p>
+
+        <h2>What good looks like. <em>A map that survives being edited.</em></h2>
+        <p>A workable Excel process map stays readable without scrolling sideways, which usually means fitting it to one printed page in landscape. If the sequence needs more horizontal room than that, it's a sign the process is really two processes under one name, and splitting it is almost always clearer than shrinking the text to fit.</p>
+        <p>Every shape and its connectors are grouped before the file is shared (select everything, right-click, Group), because an ungrouped diagram breaks the moment someone inserts a row above it rather than at the edge. This single habit prevents the most common failure mode of an Excel process map: it looks fine when it's built, and quietly falls apart the first time someone else edits the sheet around it.</p>
+        <p>Rows and columns are inserted or deleted as whole units, never by dragging individual cells, because dragging a cell that a shape is anchored near is what detaches a connector from the shape it was pointing to without any visible warning. The map looks the same at a glance; the logic underneath it is now wrong.</p>
+        <p>The sheet is named clearly and kept separate from any sheet holding live data. "Process Map: Invoice Approval v2" tells the next person what they're opening and that an earlier version exists; "Sheet 4" tells them nothing. Where more than one version genuinely needs keeping, for an audit trail or a before-and-after comparison, duplicate the sheet rather than overwriting it, and date each copy in its tab name. A single sheet repeatedly overwritten loses the one thing a process map is often used to prove: what changed, and when.</p>
+
+        <h2>A worked example. <em>A three-person invoice approval, mapped on the grid.</em></h2>
+        <p>Take a small, genuinely simple process: an invoice comes in, gets checked against a purchase order, and either gets approved or kicked back for a query. Here is how that becomes a usable Excel map rather than a scattered mess of boxes.</p>
+        <p>First, set three columns as lanes: Accounts, Finance manager, Supplier. Widen each to the same size and set a shared row height down the sheet, so every shape snaps to a consistent grid.</p>
+        <p>Second, place a rounded start terminator in the Accounts column labelled "Invoice received", followed by a rectangle for "Match to purchase order". Add a decision diamond labelled "Matches PO?" directly below it.</p>
+        <p>Third, draw the "yes" branch straight down into a rectangle for "Approve for payment" in the Accounts column, and the "no" branch crossing into the Finance manager column for "Review discrepancy", a second decision diamond for "Resolve without supplier?", and if not, a connector crossing into the Supplier column for "Query sent to supplier".</p>
+        <p>Fourth, group every shape and connector once the sequence is confirmed with whoever actually processes invoices day to day, not just the written policy. Save it as its own named sheet in the workbook rather than floating loose over financial data, so the map doesn't get deleted the next time someone clears a range during month-end.</p>
+        <p>That three-lane, two-diamond map is close to the ceiling of what Excel genuinely handles well. A fourth lane or a third layer of decisions is usually the point at which a client of mine reasonably asks whether it's still worth the manual upkeep, and the honest answer by then is generally no.</p>
+
+        <h2>Pitfalls to avoid. <em>Where an Excel process map goes wrong.</em></h2>
+        <p>Building the diagram before confirming the real sequence with whoever actually does the work is the first and most expensive mistake, and it's not specific to Excel; it's the same trap in any tool. Excel will faithfully draw whatever sequence you give it, right or wrong, and a wrong sequence drawn neatly still misleads whoever reads it.</p>
+        <p>Treating SmartArt as capable of showing a decision is the second. It can't, and forcing a branch into a SmartArt layout by adding a second disconnected shape beside it produces something that looks like a decision but isn't actually connected as one. If there's a genuine "yes, no" fork anywhere in the process, that's the signal to switch to the Shapes gallery.</p>
+        <p>Leaving shapes ungrouped is the third, and it's the one that causes the most quiet damage, because the map keeps looking correct for weeks after a connector has silently detached from the shape it used to point to. Group before sharing, every time, not just on the final version.</p>
+        <p>Holding onto Excel past the point it still fits is the fourth. Once a process genuinely needs more than one swimlane or more than one person editing it at the same time, the manual upkeep Excel demands starts costing more time than learning a dedicated tool would, and our <a href="/blog/process-mapping-tools.html">comparison of process mapping tools</a> covers where to move next once that line is crossed.</p>
+      </div>
+
+      <section class="faq" aria-label="Frequently asked questions">
+        <h2>Common <em>questions.</em></h2>
+        <details><summary>Can you make a process map in Excel?</summary><p>Yes, using the grid as alignment guides and the Insert Shapes gallery for boxes, diamonds and connectors, or SmartArt's Process layouts for a simple sequential list. It works well for a single-team process with few decision points, and gets harder to maintain once branches, swimlanes or more than about fifteen steps are involved.</p></details>
+        <details><summary>Does Excel have a swimlane template for process mapping?</summary><p>No. Excel has no native swimlane template, unlike Visio's Cross-Functional Flowchart. A workable substitute is a table with one column per team or role, shapes placed inside the column belonging to whoever performs that step, and connector arrows drawn to cross columns only where work genuinely changes hands.</p></details>
+        <details><summary>What is the difference between SmartArt and shapes for an Excel process map?</summary><p>SmartArt's Process layouts auto-arrange a simple, linear sequence and are quick to build, but they cannot show a decision point with two different paths. The Shapes gallery, used with the Alt-key snap-to-grid, gives full control over branches, loops and swimlane-style columns, at the cost of more manual layout work.</p></details>
+        <details><summary>When should a process move out of Excel and into a dedicated tool?</summary><p>Once the map needs more than two or three decision branches, more than one swimlane, or regular editing by more than one person at a time. At that point a dedicated diagramming tool's connectors, templates and co-authoring save more time than Excel's familiarity is worth, and Excel starts actively working against the map rather than for it.</p></details>
+        <details><summary>How do you keep an Excel process map from breaking when it is edited?</summary><p>Group every shape and its connectors before sharing the file, and insert or delete whole rows and columns rather than dragging individual cells, which is what detaches a connector from the shape it was pointing to. Keeping the underlying grid untouched after the map is built is what actually prevents drift.</p></details>
+      </section>
+
+      <p class="article-author-note">Written by <a href="/#about">Lauren Pearson, Founder of The Pearson Co.</a>, a Dubai-based fractional SaaS sales and GCC market entry consultant.</p>
+
+      <div class="article-cta">
+        <h2>Outgrown the Excel version of your process map? <em>Let's put it somewhere that holds.</em></h2>
+        <p>Tell me what the process is and who's involved, and I'll tell you honestly whether Excel still fits or whether it's time to move it.</p>
+        <a class="button" data-track="article_cta_click" href="/#contact">Let's talk <span>&#8593;</span></a>
+      </div>
+
+      <div class="related">
+        <p class="related-label">Related reading</p>
+        <ul>
+          <li><a href="/services/process-mapping.html">Process mapping &amp; SOP services</a></li>
+          <li><a href="/services/crm-consulting.html">CRM consulting &amp; implementation</a></li>
+          <li><a href="/blog/how-to-create-a-process-map.html">How to create a process map</a></li>
+          <li><a href="/blog/process-mapping-tools.html">Business process mapping tools compared</a></li>
+          <li><a href="/blog/process-mapping-in-visio.html">Process mapping in Visio</a></li>
+          <li><a href="/blog/process-mapping-in-lucidchart.html">Process mapping in Lucidchart</a></li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer><div class="container footer-main"><img src="/logo-the-pearson-co-light.png" alt="The Pearson Co."><p>Real meetings, real pipeline, real customers.</p><div><a href="/services/">Services</a><a href="/blog/">Knowledge Hub</a><a href="/#about">About</a><a href="/#contact">Contact</a></div></div><div class="container footer-bottom"><span>&copy; <span id="year"></span> The Pearson Co.</span><span>Dubai, UAE &middot; Global reach</span><a href="/privacy.html">Privacy</a></div></footer>
+  <a class="whatsapp-float" data-track="whatsapp_click" href="https://wa.me/971585265835?text=Hi%20Lauren%2C%20I%27d%20like%20to%20speak%20about%20working%20with%20The%20Pearson%20Co." target="_blank" rel="noopener" aria-label="Message Lauren on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L.2 24l6.5-1.7c1.7.9 3.6 1.4 5.5 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.2 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.9 1 1-3.8-.2-.4a9.8 9.8 0 1 1 8.5 4.8Zm5.4-7.3c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3.1 1 4.2.8.7-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.2-.3-.4-.4-.7-.5Z"/></svg></a>
+  <aside class="cookie-banner" id="cookie-banner" aria-label="Cookie choices" hidden>
+    <p><strong>Your privacy matters.</strong> With your permission, this site uses analytics and advertising tools to understand what is useful and improve marketing.</p>
+    <div><button class="cookie-secondary" id="cookie-reject" type="button">Essential only</button><button class="button" id="cookie-accept" type="button">Accept analytics</button></div>
+  </aside>
+  <script src="/tracking-config.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

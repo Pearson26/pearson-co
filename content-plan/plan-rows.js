@@ -16210,7 +16210,7 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "month": 12
   },
   {
@@ -18417,7 +18417,7 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct definition and a short checklist so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 12
   },
@@ -28294,7 +28294,7 @@ window.PLAN_ROWS = [
       "BreadcrumbList"
     ],
     "ai_overview_play": "Lead with a direct answer and a short checklist or template so it lifts into AI overviews.",
-    "status": "not-started",
+    "status": "published",
     "volume_source": "indicative",
     "month": 12
   },
